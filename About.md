@@ -1,3 +1,4 @@
+
 # reactor
 
 `reactor` is a straightforward realtime graphics and compute engine, focused on
@@ -26,6 +27,8 @@ well.
 
 This is an implementation for a basic program to show a 3d model in the
 viewport. Please keep in mind that all the API is still work in progress.
+
+![basic reactor usage](https://github.com/0xafbf/reactor-docs/blob/master/demo1.png)
 
 ```c++
 #include "reactor.h"
@@ -94,21 +97,22 @@ int main()
 
 I want to take some time to explain the thing about the matrices. Most of the
 time in other software you use transform data (location/rotation/scale). And
-they hide you the matrix behind it. `reactor` is designed to aid in the
+they hide the matrix math from you. `reactor` is designed to aid in the
 understanding of things, so I wanted to be able to show things like how a
 projection matrix morphs things as seen from one side for example. For me it is
 important to allow this kind of experimentation. You can see an example of this
 below.
+![matrices demo](https://github.com/0xafbf/reactor-docs/blob/master/demo2.gif)
 
 I also want to highlight the simplicity, you just have a `main` function with
 some setup, and an infinite loop with a straightforward interaction. There is no
-need to subclass or extend anything, it is somewhat pluggable in a way.
+need to subclass or extend anything, I think it is easy to integrate in some
+way.
 
 In addition to that, the idea in the future is to be able to set up your scene
-in a visual graph, below you can find a couple examples of what it would look
+in a visual graph, below you can find an example of what it would look
 like.
-
-
+![nodes demo](https://github.com/0xafbf/reactor-docs/blob/master/nodes.png)
 
 When I get to that point, I would like to have a library of commonly used
 algorithms in videogames/visualization, such as PBR rendering, ambient
@@ -118,4 +122,5 @@ to approach.
 
 Thanks for stopping by, if you are interested and would like to support this
 project, please support me on Patreon, subscribe in Youtube and Twitch.
+
 
